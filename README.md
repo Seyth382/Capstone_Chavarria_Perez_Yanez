@@ -6,6 +6,10 @@ MedLink es un proyecto de la asignatura Capstone de Ingeniería en Informática,
 
 Este repositorio reúne la documentación, las evidencias grupales e individuales y los diseños del proyecto, organizados por fase.
 
+## Repositorio del proyecto
+
+[https://github.com/Seyth382/MEDLINK](https://github.com/Seyth382/MEDLINK)
+
 ## El problema que buscamos resolver
 
 Los antecedentes médicos de una persona suelen estar distribuidos entre distintos centros de salud, correos electrónicos, archivos PDF, fotografías, recetas y exámenes. Esa fragmentación dificulta encontrar información cuando se necesita, mantener un registro actualizado y compartir antecedentes con distintos profesionales.
@@ -65,11 +69,11 @@ Las evidencias disponibles incluyen:
 - [Modelo inicial de datos](Fase_2/Evidencias_Proyecto/MODELO_DATOS/Modelo_datos_inicial_MEDLINK.md).
 - [Evidencias individuales](Fase_2/Evidencias_Individuales/): diarios de reflexión de los integrantes.
 
-### Próximas entregas y cierre
+### Fase 3 · Cierre del proyecto APT
 
 El plan contempla implementar e integrar el MVP, validar sus funcionalidades y controles de acceso, y preparar la documentación y demostración final. Los entregables previstos son el prototipo funcional, los resultados de pruebas, la documentación técnica, el manual de uso y la presentación del sistema.
 
-Actualmente no hay una carpeta de fase 3 ni evidencias de cierre en el repositorio. Estos entregables permanecen como trabajo planificado.
+Las evidencias de cierre disponibles incluyen la [presentación final de MedLink](Fase_3/EVIDENCIAS_GRUPALES/MEDLINK_Presentaci%C3%B3n_Capstone.pptx) y los [diarios de reflexión individuales](Fase_3/EVIDENCIAS_INDIVIDUALES/).
 
 ## Plan de trabajo actualizado
 
@@ -113,14 +117,17 @@ El equipo realiza seguimiento del avance y revisa las decisiones relevantes de f
 ├── FASE_1/
 │   ├── Evidencias Grupales/        # Definición, pauta y presentación
 │   └── Evidencias Individuales/    # Autoevaluaciones y reflexiones
-└── Fase_2/
-    ├── Evidencias_Grupales/        # Informe de avance y monitoreo
-    ├── Evidencias_Individuales/    # Diarios de reflexión
-    └── Evidencias_Proyecto/
-        ├── ARQUITECTURA/           # Diseño inicial de componentes
-        ├── MODELO_DATOS/           # Entidades, relaciones y reglas
-        ├── MOCKUPS/                # Capturas de las interfaces propuestas
-        └── MEDLINK _Fase 2 _1.pptx
+├── Fase_2/
+│   ├── Evidencias_Grupales/        # Informe de avance y monitoreo
+│   ├── Evidencias_Individuales/    # Diarios de reflexión
+│   └── Evidencias_Proyecto/
+│       ├── ARQUITECTURA/           # Diseño inicial de componentes
+│       ├── MODELO_DATOS/           # Entidades, relaciones y reglas
+│       ├── MOCKUPS/                # Capturas de las interfaces propuestas
+│       └── MEDLINK _Fase 2 _1.pptx
+└── Fase_3/
+    ├── EVIDENCIAS_GRUPALES/        # Presentación final de MedLink
+    └── EVIDENCIAS_INDIVIDUALES/    # Diarios de reflexión
 ```
 
 ## Equipo
